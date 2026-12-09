@@ -1,0 +1,33 @@
+name: Separatit bug report
+description: Report an audio, installation or usability problem
+title: "[Bug] "
+body:
+  - type: markdown
+    attributes:
+      value: This issue and its attachments are public. Preview the diagnostics in Separatit before sharing. Share only information you are comfortable making public.
+  - type: input
+    id: version
+    attributes:
+      label: Separatit version
+      placeholder: "0.2.0"
+    validations:
+      required: true
+  - type: input
+    id: system
+    attributes:
+      label: Operating system and hardware
+      placeholder: "macOS, Apple M2 / Windows, GPU and driver"
+    validations:
+      required: true
+  - type: textarea
+    id: steps
+    attributes:
+      label: What happened?
+      description: Describe how to reproduce the problem, what you heard and whether normal playback resumed.
+    validations:
+      required: true
+  - type: textarea
+    id: logs
+    attributes:
+      label: Diagnostics (optional)
+      description: Preview and save the text from Settings → About Us → Export Diagnostics, then attach it here or in a comment.
